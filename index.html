@@ -113,7 +113,9 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
 .wimg img{width:100%;height:100%;object-fit:contain;object-position:center;display:block;background:#fff}
 .wimg.tall img{object-fit:cover;object-position:top}
 .wimg.dark img{background:#0b0f1e}
-.wimg.assess{display:flex;flex-direction:column;justify-content:center;padding:24px;background:linear-gradient(135deg,#0c8f74,#063f34);color:#fff;text-decoration:none}
+.wimg.assess{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0;background:linear-gradient(135deg,#0c8f74,#063f34);color:#fff;text-decoration:none}
+.wimg.assess .atxt{display:flex;flex-direction:column;justify-content:center;padding:20px}
+.wimg.assess img{width:100%;height:100%;object-fit:cover;object-position:center top;background:#f6efe4}
 .wbig{font-size:26px;font-weight:800;line-height:1.1}.wsub{margin-top:8px;color:#bfe3d8;font-size:15px}
 .wbody{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}
 .wbody h3{margin:0}.wbody p{margin:0;color:var(--mute);font-size:16px}
@@ -561,7 +563,7 @@ h2.sub{margin-top:48px}
   <h2>Learning design samples</h2>
   <p class="lead">A look at how we design learning: materials from SkillBuild programs and the founder's portfolio.</p>
   <div class="ws">
-    <article class="wcard"><a class="wimg assess" href="https://themoneyplaybookassessment.netlify.app/" target="_blank" rel="noopener"><span class="wbig">AI Readiness Assessment</span><span class="wsub">Interactive, for students</span></a>
+    <article class="wcard"><a class="wimg assess" href="https://themoneyplaybookassessment.netlify.app/" target="_blank" rel="noopener"><span class="atxt"><span class="wbig">AI Readiness Assessment</span><span class="wsub">Interactive, for students</span></span><img src="work/ai-readiness-students.svg" alt="Illustration of two students taking the AI readiness assessment on a laptop" loading="lazy"></a>
       <div class="wbody"><p class="wtag">Shine2Inspire program</p><h3>Student AI Readiness Assessment</h3><p>A pre-program self-assessment that shows where each student starts with AI, so facilitators can tailor the bootcamp.</p><a class="wlink" href="https://themoneyplaybookassessment.netlify.app/" target="_blank" rel="noopener">Try the assessment</a></div></article>
     <article class="wcard"><a class="wimg" href="work/skills-taxonomy-results.jpg" target="_blank" rel="noopener"><img src="work/skills-taxonomy-results.jpg" alt="Learning plan architecture: 70/20/10 model mapped to skills, 12 job families" loading="lazy"></a>
       <div class="wbody"><p class="wtag">Founder portfolio</p><h3>Enterprise Skills Taxonomy: Learning Plan Architecture</h3><p>70/20/10 learning plans built on a skills taxonomy for 12 job families in a 2,000+ person technology organization, mapped to proficiency tiers and integrated into the learning platform.</p><a class="wlink" href="work/Enterprise-Skills-Taxonomy-Work-Sample.pdf" target="_blank" rel="noopener">View the full work sample (PDF)</a></div></article>
