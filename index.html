@@ -163,10 +163,11 @@ h2.sub{margin-top:48px}
 .segs li{background:#b9996f;border:1px solid #a8875c;border-radius:999px;padding:10px 18px;font-size:16px;color:#1d1a14}
 .segs b{color:#1d1a14}
 .eng.up{border-style:dashed}
-.ctas{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
-.ctas a{font-weight:700;color:var(--teal);text-decoration:none;font-size:18px}
+.ctas{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px;justify-items:start}
+.ctas a{display:inline-block;font-weight:700;color:#111;background:#b9996f;text-decoration:none;font-size:17px;padding:10px 18px;border-radius:999px}
 .ctas a::after{content:" \2192"}
-.ctas a:hover{text-decoration:underline}
+.ctas a:hover{background:#a8875c}
+.ctas a:focus-visible{outline:3px solid #253f3f;outline-offset:2px}
 @media (max-width:900px){.serve.five,.serve.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.serve.five,.serve.three{grid-template-columns:1fr}}
 .aiw{background:radial-gradient(110% 90% at 10% 0%,#0c8f74 0%,#06503f 50%,#042f26 100%);color:#eaf6f2;position:relative;overflow:hidden}
